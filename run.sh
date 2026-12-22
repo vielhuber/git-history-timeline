@@ -130,7 +130,7 @@ fi
 # Check if node_modules exists
 if [ ! -d "node_modules" ]; then
     echo -e "${YELLOW}Installing dependencies...${NC}"
-    npm install
+    npm ci
 fi
 
 # Build arguments for node script
